@@ -1,0 +1,6 @@
+.vscode/
+.claude/settings.local.json
+notify_error.log
+__pycache__/
+*.pyc
+hahah.py
