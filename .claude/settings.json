@@ -6,7 +6,7 @@
       "hooks": [
         {
           "type": "command",
-          "command": "python ./.claude/hooks/notify.py"
+          "command": "python .claude/hooks/notify.py"
         }
       ]
     }
@@ -17,7 +17,7 @@
       "hooks": [
         {
           "type": "command",
-          "command": "python ./.claude/hooks/notify.py"
+          "command": "python .claude/hooks/notify.py"
         }
       ]
     }
