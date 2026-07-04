@@ -6,7 +6,9 @@
       "hooks": [
         {
           "type": "command",
-          "command": "python .claude/hooks/notify.py"
+          "command": "python .claude/hooks/notify.py",
+          "async": true,
+          "timeout": 10
         }
       ]
     }
@@ -17,7 +19,8 @@
       "hooks": [
         {
           "type": "command",
-          "command": "python .claude/hooks/notify.py"
+          "command": "python .claude/hooks/notify.py",
+          "timeout": 120
         }
       ]
     }
